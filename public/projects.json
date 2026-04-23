@@ -1,0 +1,49 @@
+{
+  "projects": [
+    {
+      "id": 1,
+      "title": "E-Commerce Platform",
+      "description": "A full-stack e-commerce solution with Next.js, featuring product catalog, shopping cart, and checkout system with Stripe integration.",
+      "technologies": ["Next.js", "React", "TypeScript", "Tailwind CSS", "Stripe"],
+      "imageUrl": "/projects/ecommerce.jpg",
+      "link": "https://github.com",
+      "featured": true
+    },
+    {
+      "id": 2,
+      "title": "Real-time Chat Application",
+      "description": "WebSocket-based chat app with real-time messaging, user authentication, and room management. Built with modern web technologies.",
+      "technologies": ["Node.js", "WebSockets", "React", "MongoDB", "Express"],
+      "imageUrl": "/projects/chat.jpg",
+      "link": "https://github.com",
+      "featured": true
+    },
+    {
+      "id": 3,
+      "title": "Analytics Dashboard",
+      "description": "Interactive dashboard for data visualization and analytics. Features real-time data updates, custom charts, and comprehensive reporting.",
+      "technologies": ["React", "D3.js", "Python", "PostgreSQL", "FastAPI"],
+      "imageUrl": "/projects/dashboard.jpg",
+      "link": "https://github.com",
+      "featured": true
+    },
+    {
+      "id": 4,
+      "title": "Mobile Task Manager",
+      "description": "Cross-platform task management app with offline support, real-time sync, and collaborative features for team productivity.",
+      "technologies": ["React Native", "Firebase", "Redux", "TypeScript"],
+      "imageUrl": "/projects/taskmanager.jpg",
+      "link": "https://github.com",
+      "featured": false
+    },
+    {
+      "id": 5,
+      "title": "AI Content Generator",
+      "description": "Intelligent content generation tool powered by AI models. Supports multiple content types with customizable parameters.",
+      "technologies": ["Next.js", "OpenAI API", "TypeScript", "Tailwind CSS"],
+      "imageUrl": "/projects/ai-content.jpg",
+      "link": "https://github.com",
+      "featured": false
+    }
+  ]
+}
